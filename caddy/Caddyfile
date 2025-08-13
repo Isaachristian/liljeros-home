@@ -1,0 +1,7 @@
+jellyfin.liljeros.cloud {
+  reverse_proxy 7dtdserver:8080
+}
+
+sdtd.liljeros.cloud {
+  reverse_proxy 7dtdserver:8080
+}

@@ -1,0 +1,35 @@
+services:
+  # Caddy
+  caddy:
+    extends:
+      file: ./caddy/compose.yml
+      service: caddy
+
+  # Seven Days To Die Server
+  7dtdserver:
+    extends:
+      file: ./7D2D/compose.yml
+      service: 7dtdserver
+
+  # Minecraft Server
+  mcserver:
+    extends:
+      file: ./mcserver/compose.yml
+      service: mcserver
+
+  # Minecraft Server
+  # jellyfin:
+  #   extends:
+  #     file: ./jellyfin/compose.yml
+  #     service: jellyfin
+
+
+networks:
+  proxy:
+    name: caddy_network
+    driver: bridge
+
+
+volumes:
+  caddy_data:
+  caddy_config:

@@ -1,0 +1,21 @@
+services:
+  mcserver:
+    image: itzg/minecraft-server
+    container_name: mcserver
+    tty: true
+    stdin_open: true
+    ports:
+      - "25565:25565"
+    environment:
+      EULA: "TRUE"
+      VERSION: "1.21.8"
+      MEMORY: "8G"
+    volumes:
+      # attach the relative directory 'data' to the container's /data path
+      - ./data:/data
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    external: true
