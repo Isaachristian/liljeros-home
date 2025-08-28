@@ -5,3 +5,7 @@ jellyfin.liljeros.cloud {
 sdtd.liljeros.cloud {
   reverse_proxy 7dtdserver:8080
 }
+
+zfdash.liljeros.cloud {
+  reverse_proxy zfdash:5001
+}

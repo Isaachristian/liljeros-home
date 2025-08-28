@@ -17,6 +17,12 @@ services:
       file: ./mcserver/compose.yml
       service: mcserver
 
+  # ZfDash (ZSF Pool Management)
+  zfdash:
+    extends:
+      file: ./zfdash/compose.yml
+      service: zfdash
+
   # Minecraft Server
   # jellyfin:
   #   extends:
